@@ -32,7 +32,7 @@ public class StudentManager {
         }
     }
 
-    // Common validation - Add, Update aur CSV import teeno me use hoti hai
+    // Common validation for adding and updating students
     private void validate(Student s) throws InvalidStudentException {
 
         if (s.getStudentId() <= 0) {

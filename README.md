@@ -9,10 +9,10 @@ Console based Core Java project + JDBC (SQL).
   aur working directory project root rakho (taaki db.properties mil jaye). Main run karo.
 
 ## Database
-- Default: SQLite (`placement.db` file khud ban jaati hai, kuch install nahi karna)
-- MySQL: `db.properties` me MySQL wali lines uncomment karo, `schema.sql` run karo,
-  aur mysql-connector-j jar `lib/` folder me daalo.
-- Agar DB connect na ho to program crash nahi hota, bina save kiye memory me chalta hai.
+- Student records are stored through JDBC in the configured SQL database.
+- Default configuration: SQLite (`placement.db` database file automatically create hoti hai).
+- MySQL use karne ke liye `db.properties` me MySQL settings configure karo, `schema.sql` run karo, aur MySQL Connector/J jar `lib/` folder me add karo.
+- Agar database connect na ho to program crash nahi hota; woh temporary in-memory mode me chalta hai.
 
 ## Purane project se kya naya aaya
 | Feature | File | Syllabus topic |
@@ -27,7 +27,6 @@ Console based Core Java project + JDBC (SQL).
 | Report with Stream (filter, map, sorted, average, max, joining) | StudentReport | Streams |
 | Report file save in background thread (start, sleep, join, interrupt) | BackgroundTask | Multithreading |
 | `synchronized addStudent` | StudentManager | Synchronization |
-| CSV export / import (try-with-resources, multi-catch) | FileHandler | File handling |
 | Generic method `<T extends Student> printList` | StudentManager | Generics |
 | db.properties read karna | DBConnection | File handling |
 
@@ -35,6 +34,6 @@ Console based Core Java project + JDBC (SQL).
 ```
 src/   -> saari .java files
 lib/   -> sqlite-jdbc.jar
-db.properties, schema.sql, students.csv (sample), run.bat, run.sh
+db.properties, schema.sql, run.bat, run.sh
 TEAM_WORK_DIVISION.md
 ```

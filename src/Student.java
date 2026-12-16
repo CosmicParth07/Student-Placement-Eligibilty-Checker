@@ -75,14 +75,6 @@ public class Student implements Comparable<Student> {
         System.out.println("Backlogs: " + backlogs);
     }
 
-    // CSV file me likhne ke liye
-    public String toCsv() {
-
-        return studentId + "," + name + "," + cgpa + ","
-                + tenthPercentage + "," + twelfthPercentage
-                + "," + backlogs;
-    }
-
     // Natural ordering: Student ID ke hisaab se (Comparable)
     @Override
     public int compareTo(Student other) {

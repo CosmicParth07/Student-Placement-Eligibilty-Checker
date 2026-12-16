@@ -6,7 +6,6 @@ public class Main {
     static StudentReport report = new StudentReport();
     static InputHandler input = new InputHandler();
     static CompanyManager companies = new CompanyManager();
-    static FileHandler fileHandler = new FileHandler();
 
     public static void main(String[] args) {
 
@@ -32,11 +31,9 @@ public class Main {
             System.out.println("10. Add New Company");
             System.out.println("11. Sort Students");
             System.out.println("12. Generate Placement Report");
-            System.out.println("13. Export Students To CSV");
-            System.out.println("14. Import Students From CSV");
-            System.out.println("15. Exit");
+            System.out.println("13. Exit");
 
-            choice = input.readInt("Enter your choice: ", 1, 15);
+            choice = input.readInt("Enter your choice: ", 1, 13);
 
             switch (choice) {
 
@@ -89,19 +86,11 @@ public class Main {
                     break;
 
                 case 13:
-                    fileHandler.exportToCsv(manager.getStudents(), "students.csv");
-                    break;
-
-                case 14:
-                    fileHandler.importFromCsv(manager, "students.csv");
-                    break;
-
-                case 15:
                     System.out.println("Thank you for using our project!");
                     break;
             }
 
-        } while (choice != 15);
+        } while (choice != 13);
     }
 
     // ---------- Student Management ----------
